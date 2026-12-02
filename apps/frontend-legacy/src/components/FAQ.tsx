@@ -70,11 +70,34 @@ const FAQ: React.FC = () => {
         <p>
           「女生榜」中的选手按以下任一条件判定：有 NGOI 记录，或 NOI 获奖公示中的性别为女。
         </p>
+        <p>
+          选手、学校、比赛数据的错误（合并、拆分、学校归并等）由上游处理，请到
+          {' '}
+          <a
+            href="https://github.com/OIerDb-ng/OIerDb/issues/new/choose"
+            target="_blank"
+            rel="noreferrer noopener"
+          >
+            OIerDb-ng/OIerDb
+          </a>
+          {' '}
+          提交 Issue；不要在本 fork 提这类问题。
+          另外，改名选手目前只会反映 CCF 公示中的姓名，历史记录不会因改名而改写。
+        </p>
 
         <h5>我能够做什么？</h5>
         <p>
           可以按姓名、姓名首字母缩写、省份、年级和学校查询选手的获奖记录；
           在「选手」页可以按层级筛选、翻页查看完整榜单，点进个人页能看到全部记录。
+        </p>
+        <p>
+          请保存本站网址
+          {' '}
+          <a href="https://xiangyanhao.github.io/OIerDb-LexRank/">
+            https://xiangyanhao.github.io/OIerDb-LexRank/
+          </a>
+          {' '}
+          以便再次访问。
         </p>
 
         <h5>许可与署名</h5>
